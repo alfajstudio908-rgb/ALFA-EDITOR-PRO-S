@@ -1,0 +1,6 @@
+{
+  "name": "ALFA EDITOR PRO",
+  "description": "Professional browser and mobile multi-track video editing studio with VN-style timeline, 100+ effects, 50+ color filters, chroma key, keyframes, audio mastering, and 4K export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
